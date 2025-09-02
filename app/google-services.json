@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "88294890202",
+    "project_id": "legalease-f8051",
+    "storage_bucket": "legalease-f8051.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88294890202:android:7af5b22b4de0d7243563e3",
+        "android_client_info": {
+          "package_name": "com.devian.legalease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArSoS4NBbex5i4dgVEdsIz_op8nrMPtfs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

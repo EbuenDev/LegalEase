@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_lawyer_directory"
+            android:icon="@android:drawable/ic_menu_search"
+            android:title="Lawyer Directory" />
+    </group>
+
+    <item android:title="Recent Conversations">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_recent_conversations_placeholder"
+                    android:icon="@android:drawable/ic_menu_recent_history"
+                    android:title="No recent conversations" />
+            </group>
+        </menu>
+    </item>
+
+</menu>
